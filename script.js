@@ -12,13 +12,13 @@ const translations = {
     footerText: "© 2026 Erra Studio. Всі права захищені.",
     phoneLabel1: "Адміністратор:",
     phoneLabel2: "Адміністратор:",
-    bannerText: "🎁 Пробне заняття — 250 грн.",
+    bannerText: "🎁 Пробне заняття — 300 грн.",
     bannerSubtext: "Запишись і переконайся особисто.",
     "hero-location": "Вишгород · Міжріччя",
     "hero-sub": "Йога і фітнес — поруч із домом",
-    "hero-main-btn": "Пробне заняття — 250 грн",
+    "hero-main-btn": "Пробне заняття — 300 грн",
     "hero-trust-line": "Підійде для новачків · Безпечне навантаження",
-    "sticky-cta-btn": "Пробне заняття — 250 грн",
+    "sticky-cta-btn": "Пробне заняття — 300 грн",
     "nav-home": "Головна",
     "nav-prices": "Ціни",
     "nav-classes": "Напрямки",
@@ -51,7 +51,7 @@ const translations = {
     "faq-q-4": "Чи можна вагітним?",
     "faq-a-4": "Так — у нас є спеціальний напрямок «Йога для вагітних». Практика адаптована для кожного триместру і допомагає підтримувати тіло та емоційний стан. Перед початком рекомендуємо проконсультуватися з лікарем.",
     "faq-q-5": "Як записатися?",
-    "faq-a-5": "Найшвидше — написати нам у Telegram або через instasport.ua. Ми підберемо зручний час і напрямок. Пробне заняття коштує 250 грн — це найкращий спосіб познайомитися зі студією.",
+    "faq-a-5": "Найшвидше — написати нам у Telegram або через instasport.ua. Ми підберемо зручний час і напрямок. Пробне заняття коштує 300 грн — це найкращий спосіб познайомитися зі студією.",
     "faq-cta": "Є ще питання? Напишіть нам",
 
     // Квіз
@@ -70,7 +70,7 @@ const translations = {
     "quiz-q2-a3": "Онлайн",
     "quiz-back-btn": "← Назад",
     "quiz-result-label": "Твій напрямок",
-    "quiz-result-btn-text": "Записатися на пробне — 250 грн",
+    "quiz-result-btn-text": "Записатися на пробне — 300 грн",
     "quiz-restart-btn": "↻ Пройти ще раз",
 
     // Як почати
@@ -79,10 +79,10 @@ const translations = {
     "step-1-title": "Обери напрямок",
     "step-1-text": "Підкажемо формат під твій стан і цілі — просто напиши нам",
     "step-2-title": "Приходь на пробне заняття",
-    "step-2-text": "250 грн — познайомишся зі студією і тренером без зобов'язань",
+    "step-2-text": "300 грн — познайомишся зі студією і тренером без зобов'язань",
     "step-3-title": "Обери комфортний формат",
     "step-3-text": "Тренер підкаже оптимальний абонемент саме для тебе",
-    "steps-btn": "Записатися на пробне — 250 грн",
+    "steps-btn": "Записатися на пробне — 300 грн",
 
     // Блок "для кого"
     "for-whom-title": "Обери заняття під свій стан",
@@ -217,13 +217,13 @@ const translations = {
     footerText: "© 2026 Erra Studio. All rights reserved.",
     phoneLabel1: "Administrator:",
     phoneLabel2: "Administrator:",
-    bannerText: "🎁 Trial class — 250 UAH.",
+    bannerText: "🎁 Trial class — 300 UAH.",
     bannerSubtext: "Sign up and see for yourself.",
     "hero-location": "Vyshhorod · Mizhrichchia",
     "hero-sub": "Yoga and fitness — close to home",
-    "hero-main-btn": "Trial class — 250 UAH",
+    "hero-main-btn": "Trial class — 300 UAH",
     "hero-trust-line": "Perfect for beginners · Safe for your body",
-    "sticky-cta-btn": "Trial class — 250 UAH",
+    "sticky-cta-btn": "Trial class — 300 UAH",
     "nav-home": "Home",
     "nav-prices": "Prices",
     "nav-classes": "Classes",
@@ -256,7 +256,7 @@ const translations = {
     "faq-q-4": "Can pregnant women join?",
     "faq-a-4": "Yes — we have a dedicated Pregnancy Yoga class. The practice is adapted for each trimester and helps support both body and emotional wellbeing. We recommend consulting your doctor before starting.",
     "faq-q-5": "How do I sign up?",
-    "faq-a-5": "The fastest way is to message us on Telegram or book via instasport.ua. We'll find a convenient time and class for you. A trial class costs 250 UAH — the best way to get to know the studio.",
+    "faq-a-5": "The fastest way is to message us on Telegram or book via instasport.ua. We'll find a convenient time and class for you. A trial class costs 300 UAH — the best way to get to know the studio.",
     "faq-cta": "More questions? Message us",
 
     // Quiz
@@ -276,7 +276,7 @@ const translations = {
     "quiz-q1-a4": "Pregnancy",
     "quiz-back-btn": "← Back",
     "quiz-result-label": "Your direction",
-    "quiz-result-btn-text": "Book a trial — 250 UAH",
+    "quiz-result-btn-text": "Book a trial — 300 UAH",
     "quiz-restart-btn": "↻ Take again",
 
     // How to start
@@ -285,10 +285,10 @@ const translations = {
     "step-1-title": "Choose a direction",
     "step-1-text": "We'll suggest a format for your state and goals — just message us",
     "step-2-title": "Come to a trial class",
-    "step-2-text": "250 UAH — get to know the studio and trainer with no commitment",
+    "step-2-text": "300 UAH — get to know the studio and trainer with no commitment",
     "step-3-title": "Pick a comfortable format",
     "step-3-text": "The trainer will suggest the best subscription just for you",
-    "steps-btn": "Book a trial — 250 UAH",
+    "steps-btn": "Book a trial — 300 UAH",
 
     // For whom block
     "for-whom-title": "Choose a class for your state",
